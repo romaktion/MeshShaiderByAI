@@ -1,0 +1,36 @@
+﻿# Build directories
+build/
+cmake-build-*/
+out/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj
+*.vcxproj.filters
+*.sln
+
+# IDE
+.idea/
+.vscode/
+
+# Compiled binaries
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.exp
+
+# Shader compiled files
+*.cso
+*.dxo
+
+# Windows
+Thumbs.db
+Desktop.ini
+

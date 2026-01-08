@@ -9,6 +9,10 @@ set(SOURCES
     src/main.cpp
     src/D3D12Context.cpp
     src/D3D12Context.h
+    src/FontParser.cpp
+    src/FontParser.h
+    src/GlyphData.cpp
+    src/GlyphData.h
 )
 
 # Shader files
